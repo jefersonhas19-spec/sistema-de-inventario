@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Panel Administrador</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f5f5f5;
+            margin: 0;
+        }
+
+        header {
+            background: #0074D9;
+            color: white;
+            padding: 15px;
+        }
+
+        nav {
+            background: #eee;
+            padding: 10px;
+        }
+
+        nav a {
+            margin-right: 15px;
+            text-decoration: none;
+            color: #0074D9;
+            font-weight: bold;
+        }
+
+        main {
+            padding: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        th,
+        td {
+            padding: 10px;
+            border: 1px solid #ccc;
+            text-align: left;
+        }
+
+        th {
+            background: #0074D9;
+            color: white;
+        }
+
+        .btn {
+            padding: 6px 12px;
+            text-decoration: none;
+            border-radius: 4px;
+            margin-right: 5px;
+        }
+
+        .btn-ver {
+            background: #0074D9;
+            color: white;
+        }
+
+        .btn-editar {
+            background: #2ECC40;
+            color: white;
+        }
+
+        .btn-eliminar {
+            background: #FF4136;
+            color: white;
+        }
+
+        .btn-ajustar {
+            background: #FF851B;
+            color: white;
+        }
+
+        .form-agregar {
+            margin-top: 30px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 5px #ccc;
+        }
+
+        .form-agregar label {
+            display: block;
+            margin-top: 10px;
+        }
+
+        .form-agregar input {
+            width: 100%;
+            padding: 8px;
+            margin-top: 5px;
+        }
+
+        .btn-guardar {
+            background: #2ECC40;
+            color: white;
+            border: none;
+            margin-top: 15px;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1>Inventario Integridad</h1>
+        <p>Bienvenido, <strong>Administrador</strong> | <a href="login.html" style="color:white;">Cerrar sesión</a></p>
+    </header>
+
+    <nav>
+        <a href="admin.html">Inventario</a>
+        <a href="#">Auditoría</a>
+    </nav>
+
+    <main>
+        <h2>Lista de artículos</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Código</th>
+                    <th>Nombre</th>
+                    <th>Cantidad</th>
+                    <th>Umbral</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>P001</td>
+                    <td>Laptop Lenovo</td>
+                    <td>3 (ALERTA)</td>
+                    <td>5</td>
+                    <td>
+                        <a class="btn btn-editar" href="#">Editar</a>
+                        <a class="btn btn-eliminar" href="#">Eliminar</a>
+                    </td>
+                </tr>
+                <tr>
+                    <td>P002</td>
+                    <td>Mouse Logitech</td>
+                    <td>20</td>
+                    <td>10</td>
+                    <td>
+                        <a class="btn btn-editar" href="#">Editar</a>
+                        <a class="btn btn-eliminar" href="#">Eliminar</a>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- 👇 Formulario de agregar productos (simulación) -->
+        <div class="form-agregar">
+            <h3>Agregar nuevo producto</h3>
+            <form>
+                <label>Código:
+                    <input type="text" placeholder="Ej: P003">
+                </label>
+                <label>Nombre:
+                    <input type="text" placeholder="Ej: Teclado Mecánico">
+                </label>
+                <label>Cantidad:
+                    <input type="number" placeholder="Ej: 15">
+                </label>
+                <label>Umbral:
+                    <input type="number" placeholder="Ej: 5">
+                </label>
+                <button type="submit" class="btn-guardar">Guardar producto</button>
+            </form>
+        </div>
+    </main>
+</body>
+
+</html>
